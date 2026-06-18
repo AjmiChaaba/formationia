@@ -1,4 +1,4 @@
-# calculator.py — fichier à reviewer (intentionnellement défectueux)
+# ajmi calculator.py — fichier à reviewer (intentionnellement défectueux)
 def diviser(x, y):
     try:
         resultat = x / y
